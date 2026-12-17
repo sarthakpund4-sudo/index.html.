@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Cloud Web Page</title>
+</head>
+<body><h1>Welcome to Cloud Computing</h1>
+<h2>Static Web Page</h2>
+<p>This web page is created using HTML.</p>
+<p>It is hosted using GitHub Pages.</p>
+</body>
+</html>
+
